@@ -1,9 +1,16 @@
 # Sportlify v1
 
-Application Next.js (React 19) pour la gestion d'équipes sportives (événements, RSVP, communication d'équipe), avec UX moderne orientée produit.
+Version 1 d'une application moderne de gestion d'équipes sportives (inspirée de SportEasy, mais orientée UX/UI premium), construite avec Next.js.
+
+## Fonctionnalités v1
+- Dashboard d'équipe moderne avec KPI en direct.
+- Planning d'événements (entraînement, match, réunion).
+- RSVP interactif (Présent / Peut-être / Absent).
+- Fil de communication d'équipe.
+- Thème clair/sombre persistant.
 
 ## Stack
-- Next.js + React
+- Next.js + React + TypeScript
 - Tailwind CSS v4
 - Supabase
 - Axios
@@ -11,10 +18,10 @@ Application Next.js (React 19) pour la gestion d'équipes sportives (événement
 - Framer Motion
 - GSAP
 
-## Démarrage
+## Lancer le projet
 ```bash
 npm install
 npm run dev
 ```
 
-Créer votre `.env.local` depuis `.env.example`.
+Copier `.env.example` vers `.env.local` puis renseigner les variables.
